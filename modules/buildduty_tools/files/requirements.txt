@@ -11,10 +11,10 @@ automat==0.8.0
 cffi==1.13.1
 constantly==15.1.0
 # Bug 1507497 - Cryptography unable to update past 2.3.x on scriptworkers
-cryptography==2.3.1  # pyup: ignore
+cryptography==46.0.7  # pyup: ignore
 enum34==1.1.6
 hyperlink==19.0.0
-idna==2.8
+idna==3.15
 incremental==17.5.0
 ipaddress==1.0.23
 pyOpenSSL==19.0.0
